@@ -1,9 +1,9 @@
-Edouard:
+# Edouard (Scrum master)
 
-Albert:
+# Albert
 
-Cedric:
+# Cédric
 
-Romain:
+# Romain
 
-Adrien:
+# Adrien
