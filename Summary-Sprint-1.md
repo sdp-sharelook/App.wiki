@@ -8,3 +8,4 @@ First job was to create the translate API which will allow to translate a msg fr
 # Romain
 
 # Adrian
+I designed the data structure for a collection of Words, then the abstraction for saving them to permanent storage. I also implemented that abstraction for local internal storage. No problems here, but it was kinda scary to "work in the dark" because nobody had pushed any of their work until I was already done. I had to make assumptions on how we would want to abstract Words.
