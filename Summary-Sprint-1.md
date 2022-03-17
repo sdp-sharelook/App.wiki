@@ -1,4 +1,5 @@
 # Edouard
+I have added the Section activity Layout and designed it so the user can add sections. The main problem was to let the user create many sections and thus have a library with all the sections. To do so, I have used a recyclerView. Also, I had to add the fact that each section is clickable and open their own layout.
 
 # Albert (Scrum master)
 
