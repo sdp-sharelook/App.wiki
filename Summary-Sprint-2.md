@@ -8,4 +8,5 @@ I created the UI related to my work of the past week, and we work on using corou
 # Romain
 I implemented the speechrecognition feature also with a small demo UI. It is supposed to ask correctly permissions for record audio, handle errors correctly... My main problem was again testing. I have no idea how im supposed to test that (I also couldn't find how to test permissions requests with Espresso)
 I also did quick refactoring in the text-to-speech activity, and isolated the part responsible of speaking in another file.
-# Adrien
+# Adrian
+I started the week with some bugfixes and warning sqashing. Also research for database. I then had to stop all that to learn how to do async in kotlin, then I refactored translator using that knowledge. I wasn't able to start any actual work on the database.
