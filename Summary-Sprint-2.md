@@ -3,6 +3,7 @@ I have added tests to the work I have done last week. Moreover, I have added a p
 # Albert
 
 # Cédric
+I created the UI related to my work of the past week, and we work on using coroutines for the async tasks. To be able to do correct tests, I used to add IdleResource which can tell to expresso when an async task is done to be able to run the suite of tests correctly. We're now able to select source and target languages, and dynamically translate a text.
 
 # Romain
 I implemented the speechrecognition feature also with a small demo UI. It is supposed to ask correctly permissions for record audio, handle errors correctly... My main problem was again testing. I have no idea how im supposed to test that (I also couldn't find how to test permissions requests with Espresso)
