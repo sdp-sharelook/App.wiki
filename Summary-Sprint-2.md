@@ -1,7 +1,7 @@
 # Edouard (Scrum master)
 I have added tests to the work I have done last week. Moreover, I have added a popup after adding a section where you can edit the name section and select the language of traduction.
 # Albert
-
+Started adding tests to user sign-up and login using firebase. Tests were initially integration testing as in making actual firebase api calls and everything was going well. Tests worked but then stopped passing when ran together and after I got that fixed they didn't work on cirrus. A lot of time spent looking at documenation etc but no fix in sight except adapting the testing to use dependency injection
 # Cédric
 I created the UI related to my work of the past week, and we work on using coroutines for the async tasks. To be able to do correct tests, I used to add IdleResource which can tell to expresso when an async task is done to be able to run the suite of tests correctly. We're now able to select source and target languages, and dynamically translate a text.
 
