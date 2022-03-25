@@ -1,4 +1,5 @@
 # Edouard
+I have added an edit button to be able to change the title and the language of the section. Moreover, I have added a delete button to delete the section you want. The hard work was to link the popup to the edit button and to recover the flag from the spinner. Also, I took a will to understand where I had to write the code to use the pop-up binding and communicate between the recycler view and the popup.
 # Albert
 Added a new class called AuthProvider that creates an abstraction layer between authorization in app and the firebase authorization service. This allows for testing without any network calls.
 # Cédric
