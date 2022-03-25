@@ -3,6 +3,7 @@ I have added an edit button to be able to change the title and the language of t
 # Albert
 Added a new class called AuthProvider that creates an abstraction layer between authorization in app and the firebase authorization service. This allows for testing without any network calls.
 # Cédric
+I have added the detect language features which by calling the mlkit API, allow to detect the source language typed, and therefore translate it. This option is the default one on openning the app.
 # Romain
 I merged the tts activity and the sr activity into the translator activity for usability. I also edited the speech recognizer to allow real time recognition.  I created a new activity NavigationMenuActivity for navigation with a hamburger menu in every other activity. I wrote a few tests to increase coverage
 # Adrian
