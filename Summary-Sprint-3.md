@@ -5,3 +5,4 @@ Added a new class called AuthProvider that creates an abstraction layer between 
 # Romain
 # Adrien
 # Saged
+Changed Sign Up Activity Layout 
