@@ -5,6 +5,7 @@ Added a new class called AuthProvider that creates an abstraction layer between 
 # Cédric
 # Romain
 I merged the tts activity and the sr activity into the translator activity for usability. I also edited the speech recognizer to allow real time recognition.  I created a new activity NavigationMenuActivity for navigation with a hamburger menu in every other activity. I wrote a few tests to increase coverage
-# Adrien
+# Adrian
+I linked the realtime database. Took me way too long to figure out the async implementation, so I made a naive implementation so that it works. After 12 hours of work, we can read from database, and I didn't have the heart to do another triple injection for tests. So the coverage is low.
 # Saged
 Added Fields to the Sign Up Activity and instaured checks on entered values. Did not figure out a way of testing correct appearance of error messages in the UI. Wrote tests that interacts thoroughly with the UI without crashing.
