@@ -4,3 +4,4 @@ Added a new class called AuthProvider that creates an abstraction layer between 
 # Cédric
 # Romain
 # Adrien
+# Saged
