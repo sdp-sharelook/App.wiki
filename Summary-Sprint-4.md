@@ -9,4 +9,5 @@ I have completed the SectionDetailActivity to permit to load word and their tran
 # Adrian
 I have tried to make tests for my previous database implementation. Turns out it was untestable: had to redesign it into a repository pattern, which makes the things that use it testable. However everything that talks directly to firebase remains untestable, which is most of my code. 😢 I will ask during the meeting how exactly we can test that efficiently.
 # Saged
+I hdded a camera feature that opens the camera, takes a picture and saves it. There was an unexpected bug that took a lot of time to fix and did not leave enough time to thoroughly test the camera. Few more tests are needed.
 
