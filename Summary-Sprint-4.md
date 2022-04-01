@@ -6,5 +6,6 @@ Mostly changes style values, added custom colors generated using material ui the
 # Cédric
 # Romain
 # Adrian
+I have tried to make tests for my previous database implementation. Turns out it was untestable: had to redesign it into a repository pattern, which makes the things that use it testable. However everything that talks directly to firebase remains untestable, which is most of my code. 😢 I will ask during the meeting how exactly we can test that efficiently.
 # Saged
 
