@@ -6,7 +6,7 @@ Mostly changes style values, added custom colors generated using material ui the
 # Cédric
 I have completed the SectionDetailActivity to permit to load word and their translation into the appropriate sections. It tooks me a lot of time to navigate into the tutorials to know how to do it properly. 
 # Romain
-I have started to create a language selector with languages sorted by displayname, the flag of each country, a searchbar and indications about availability of a language for the different features. This task was a bit too long and I couldn't finish the integration in the translator activity and I couldn't even start writing tests for it. That will be my tasks for sprint 5.
+I have started to create a "language selector" (a dialog with a searchbar, flags, sorted languages...). This feature was really too big for one week, so I  coudln't finish correctly the integration of this feature with the already available features, i couldn't write tests for it, and i broke a few tests with it. That's why I merged no PR this sprint.  I'll do testing and finishing integration for all this next week.
 # Adrian
 I have tried to make tests for my previous database implementation. Turns out it was untestable: had to redesign it into a repository pattern, which makes the things that use it testable. However everything that talks directly to firebase remains untestable, which is most of my code. 😢 I will ask during the meeting how exactly we can test that efficiently.
 # Saged
