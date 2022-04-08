@@ -1,5 +1,5 @@
 # Edouard
-
+I have linked the translator to the database and to the section. So when you create a section, it creates a space in the firebase database to register the words of that specified section. Thus I also added functionality to register the word with its translation from the translator to a chosen section. I struggle to understand how the coroutines and the communication with the database work. As the interface of Andrian that I have used is not feeding well how I wanted to implement it. Therefore, I will refactor it and upgrade it.
 # Albert
 Researched different spaced repetition algorithms and decided to go for the supermemo one. Currently implemented a simple caching system and calculation of next review time based on a few paremeters. User quizzing still needs to be implemented so we can actually use it in practice.
 # Cédric (Scrum master)
