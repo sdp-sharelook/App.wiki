@@ -9,5 +9,8 @@ I worked on linking the navbar to the corresponding activity. Navigation is alre
 I have finished the integration of the language selector with the translator activity. The speechrecognizer and the text-to-speech are now well bound to input and output language. I have written a few tests for the Language data class, created 
  machers for this new class. The language selection dialog and the language adapter are now well tested in the translatoractivitytest but there is no androidtest for only it now (due to problems with coroutine testing). I will do it in a future sprint. 
 # Adrian
+In this sprint I started trying to improve our testing environment. I used robolectric and hilt and that took a lot of time. It's also not finished.
+I cleaned up most of the code that had a bunch of warnings, but for now it's stuck in the same branch as robolectric etc...
+Will finish that in next sprint.
 
 # Saged
