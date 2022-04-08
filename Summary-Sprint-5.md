@@ -6,7 +6,8 @@ Researched different spaced repetition algorithms and decided to go for the supe
 I worked on linking the navbar to the corresponding activity. Navigation is already implanted on android using navigation + fragment. Therefore, I had to transform all the activity into a fragment, and make the test work on it. It took me some hours to do that and make the test works. Currently, I could do Translate, Section and database view. Need some more hours to finish that job.
 
 # Romain
-
+I have finished the integration of the language selector with the translator activity. The speechrecognizer and the text-to-speech are now well bound to input and output language. I have written a few tests for the Language data class, created 
+ machers for this new class. The language selection dialog and the language adapter are now well tested in the translatoractivitytest but there is no androidtest for only it now (due to problems with coroutine testing). I will do it in a future sprint. 
 # Adrian
 
 # Saged
