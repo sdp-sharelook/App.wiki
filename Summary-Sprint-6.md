@@ -1,4 +1,5 @@
 # Edouard
+This week I have linked the text recognition feature with the camera. Then I tried to implement the database real-time reader to be able to get all the translated word from the database. I had to use a feature already implemented by Andrian. However, Andrian's tools were not working so I decided to keep that task for next week and focus on linking all the camera feature with the translator and thus also to sections.
 # Albert
 # Cédric
 # Romain
