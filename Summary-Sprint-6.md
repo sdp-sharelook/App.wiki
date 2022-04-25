@@ -9,3 +9,4 @@ These two weeks I spent trying to finally finish adding hilt to the project to c
 If no miracle happens, I won't be able to merge anything this week.
 Next week maybe I'll just rewrite everyone's tests from scratch, see how they like it.
 # Saged (Scrum master)
+These past weeks I implemented an image viewer in the section part. Spent more time getting a good grip of the existing code and reading online guides about recyclerViews than actually writing code. Further work on this part is contingent on having implemented images in the database. Will be task of following week.  
