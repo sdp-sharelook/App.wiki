@@ -14,3 +14,4 @@ I cleaned up most of the code that had a bunch of warnings, but for now it's stu
 Will finish that in next sprint.
 
 # Saged
+In this sprint, I wrote better tests for the signup activity since i had a better grasp on UI testing and tested more thoroughly the camera. However, it is not possible to get better code coverage for the camera activity.
