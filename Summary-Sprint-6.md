@@ -1,5 +1,5 @@
 # Edouard
-This week I have linked the text recognition feature with the camera. Then I tried to implement the database real-time reader to be able to get all the translated word from the database. I had to use a feature already implemented by Andrian. However, Andrian's tools were not working so I decided to keep that task for next week and focus on linking all the camera feature with the translator and thus also to sections.
+This week I have linked the text recognition feature with the camera. Then I tried to implement the database real-time reader to be able to get all the translated word from the database. I had to use a feature already implemented by Andrian. However, Andrian's tools were not working so I decided to keep that task for next week and focus on linking all the camera features with the translator and thus also to sections.
 # Albert
 # Cédric
 I worked on the navbar to finish swapping all activities into fragments, it took me a bunch of time again, but this time I was able to push my work. But I fronted a big problem which is that tests pass in my phone in local, but doesn't work on cirrus, after hours of debug I can't handle the problem. I've looked how others team handle the test with navigation and fragments, and it looked like they are using hilt to do this, so I think only using hilt can help us.
