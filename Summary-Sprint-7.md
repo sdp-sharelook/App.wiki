@@ -1,5 +1,5 @@
 # Edouard
-
+Worked on collecting the data from the firebase database for each start of section activity. It took me a while to understand how to use the flow function to collect the data and above all how to notify the activity that the data set has changed in a Coroutine. Could not merge my pull request as our way of adding new pages is being deprecated in favor of using fragments but that part hasn't been merged yet. 
 # Albert
 Worked on Quiz Ui and system but couldn't create pull request as our way of adding new pages is being deprecated in favor of using fragments but that part hasn't been merged yet. 
 # Cédric
