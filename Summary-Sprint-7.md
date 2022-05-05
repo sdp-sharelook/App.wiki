@@ -7,5 +7,6 @@ Worked on making those test pass, but we find the problem is not from my branch 
 # Romain
 
 # Adrian
+Finally managed to add hilt. Also started the work of doing di and testing with it.
 
 # Saged
