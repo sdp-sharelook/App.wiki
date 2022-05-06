@@ -1,6 +1,7 @@
 # Edouard
 Worked on refactoring all the tests with Hilt to lunch them on robot electric. I had to understand how the robot electric work and how to use Hilt features in a good way. 
 # Albert
+Worked on restructuring how we save words to the database, they are now automagically saved using gson (yes g not j). Getting data from the database and adding some is supported but more work needs to be done to support all the child listener operations in RTDB.
 
 # Cédric
 A lot of works on refactoring tests with Edouard and Adrian on the test team, to make the tests pass on cirrus due to all the problems we have now for 2 weeks. Had to learn how hilt and robolectric is working, tedious job again.
