@@ -12,3 +12,4 @@ A lot of works on refactoring tests with Edouard and Adrian on the test team, to
 I tried to manage this by making teams, one for the tests, one for the feature. On the test team, we managed to basically refactor all the test except for some garbage ones (OtherSignupTest, FinalSignupTest, we should tell saged he can use the same file for multiple tests next time he is available)
 I didn't see much happening in the other team... let's hope they do something.
 # Saged
+Managed to add map fragment and markers on the map corresponding to the geolocalization of the translations. Also managed to put an image popup when clicking on the marker to show the picture taken at the time. Words were hardcoded in the app, have to change the list of words to get it from the database.
