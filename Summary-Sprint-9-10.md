@@ -5,7 +5,8 @@ Made changes to the RDTBWordList to actually use all callbacks correctly, that m
 # Cédric
 
 # Romain
-
+I have created a picture selector that let the user choose if he wants to take a picture online or with his camera. Big refactoring for that, i have 
+rewritten the camera class. I have also isolated the permission process, because we were using twice the same lines of code  (code duplication), and they were not working at both places (camera and speechrecognizer)
 # Adrian
 Created a FragmentScenario for testing. Also fixed (multiple times) problems with coverage, because jacoco doesn't understand hilt. Worked really hard to make coverage higher, and got to ~50%. Maintainability got slightly better because I was repairing everything I was touching, but some sticky problems remain.
 # Saged
