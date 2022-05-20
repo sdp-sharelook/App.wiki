@@ -10,3 +10,4 @@ rewritten the camera class. I have also isolated the permission process, because
 # Adrian
 Created a FragmentScenario for testing. Also fixed (multiple times) problems with coverage, because jacoco doesn't understand hilt. Worked really hard to make coverage higher, and got to ~50%. Maintainability got slightly better because I was repairing everything I was touching, but some sticky problems remain.
 # Saged
+Redid map marker image popup design because old design was clunky and bad. Pictures are now downloaded from a url. Tried to implement a timeline slider but struggle a lot with the feature slider and using coordinateLayout with mapFragment.
