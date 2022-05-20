@@ -7,6 +7,7 @@ Worked on restructuring how we save words to the database, they are now automagi
 A lot of works on refactoring tests with Edouard and Adrian on the test team, to make the tests pass on cirrus due to all the problems we have now for 2 weeks. Had to learn how hilt and robolectric is working, tedious job again.
 
 # Romain
+Helped on doing the word-map even if sajed did most of the work
 
 # Adrian (Scrum master)
 I tried to manage this by making teams, one for the tests, one for the feature. On the test team, we managed to basically refactor all the test except for some garbage ones (OtherSignupTest, FinalSignupTest, we should tell saged he can use the same file for multiple tests next time he is available)
