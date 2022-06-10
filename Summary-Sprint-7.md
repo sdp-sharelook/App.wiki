@@ -10,3 +10,4 @@ Worked on making those test pass, but we find the problem is not from my branch 
 Finally managed to add hilt. Also started the work of doing di and testing with it.
 
 # Saged
+I initially started working making the lists in sections persistent, so they are still there after going to other parts of the app and coming back. But due to not being organized, this part overlapped with what Edouard did so it was not pushed.
