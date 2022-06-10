@@ -11,3 +11,4 @@ Finally, I have done all the tests on section classes.
 I just can't anymore.
 
 # Saged
+Spent time fixing map and trying to write tests.
